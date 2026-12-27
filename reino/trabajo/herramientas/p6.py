@@ -1,0 +1,31 @@
+S={
+57:("Mateo 13:44-52","El tesoro y la perla: el valor del Reino; vender todo con gozo; la red. Abre la parte 6: vivir bajo el Rey.","tesoro escondido|perla|vendi[óo] todo|gozoso|la red","mateo|par[áa]bolas",[]),
+58:("Mateo 13:31-33","Mostaza y levadura: comienzo pequeño, crecimiento seguro; la expansión histórica del evangelio; paciencia.","mostaza|levadura|crecimiento del reino|peque[ñn]o comienzo|expansi[óo]n","mateo",[]),
+59:("Mateo 13:24-30, 36-43","Trigo y cizaña: convivencia hasta la siega; no arrancar antes; juicio final; la iglesia mezclada.","ciza[ñn]a|la siega|buena semilla|iglesia visible|disciplina","mateo",[]),
+60:("Mateo 25:14-30","Los talentos: mayordomía, fidelidad en lo poco, el temor que entierra; rendir cuentas. Trabajo, tiempo, dones.","talentos|mayordom|siervo bueno y fiel|enterr|rendir cuentas","mateo",[]),
+61:("Mateo 6:19-34","Buscad primeramente el Reino: tesoros, el ojo, dos señores, el afán; dinero y ansiedad.","buscad primeramente|dos se[ñn]ores|afan[ée]is|riquezas|Mam[óo]n","mateo|sermón del monte",[]),
+62:("Mateo 7:13-29","Puerta angosta, falsos profetas, no todo el que dice Señor, la casa sobre la roca: oír y hacer.","puerta estrecha|puerta angosta|sobre la roca|Se[ñn]or, Se[ñn]or|falsos profetas","mateo|sermón del monte",[]),
+63:("Lucas 10:25-37","El gran mandamiento y el buen samaritano: amar a Dios y al prójimo; quién es mi prójimo; misericordia práctica.","buen samaritano|pr[óo]jimo|gran mandamiento|amar[áa]s al Se[ñn]or|sacerdote y (el )?levita","lucas",[]),
+64:("Lucas 9:57-62; 14:25-33","El costo de seguir al Rey: la cruz, calcular el gasto, sin mirar atrás; discipulado y gracia.","tome su cruz|discipulado|calcula|mira hacia atr[áa]s|negarse a s[íi] mismo","lucas",[]),
+65:("Mateo 6:5-9","La oración del Rey (abre parte 7, estudio del Padrenuestro, sin escribir oraciones): orar en secreto, no vanas repeticiones; Padre nuestro: adopción, comunidad, reverencia.","Padre nuestro|en secreto|vanas repeticiones|en los cielos|adopci[óo]n","mateo|sermón del monte",[]),
+66:("Ezequiel 36:22-28; Mateo 6:9","Santificado sea tu nombre: el nombre de Dios profanado y reivindicado; corazón nuevo; mi conducta y su fama.","santificado sea|tu nombre|profanad|coraz[óo]n nuevo|gloria de Dios","ezequiel|mateo",[]),
+67:("Lucas 11:1-13","Venga tu reino: qué pedimos (avance del evangelio, gobierno en mí, consumación); persistencia; el Espíritu como don.","venga tu reino|importun|pedid y se os dar[áa]|ense[ñn]anos a orar|Esp[íi]ritu Santo a los que","lucas",[]),
+68:("Romanos 12:1-2; Mateo 6:10","Hágase tu voluntad: voluntad revelada y secreta; sacrificio vivo; renovar el entendimiento; discernir.","h[áa]gase tu voluntad|voluntad de Dios|sacrificio vivo|renovaci[óo]n|entendimiento","romanos",[]),
+69:("Mateo 6:11-13","Pan, perdón y protección: dependencia diaria; deudas; tentación y el maligno.","pan nuestro|cada d[íi]a|nuestras deudas|no nos metas|l[íi]branos del mal","mateo|sermón del monte",[]),
+70:("1 Crónicas 29:10-20; Mateo 6:13","Tuyo es el reino, el poder y la gloria: la doxología y su base textual (manuscritos) según fuentes; la de David; dar con gozo. Cierra la parte 7. No escribir oraciones.","tuyo es el reino|doxolog[íi]a|tuya es, oh Jehov[áa]|manuscritos|Am[ée]n","cr[óo]nicas|mateo",[]),
+}
+S2={
+71:("Romanos 8:12-30","Hijos y herederos (abre parte 8: pertenecemos a Él): adopción, el Espíritu, sufrir y ser glorificados, la creación gime.","adopci[óo]n|herederos|Abba|primicias|conformes a la imagen","romanos",[]),
+72:("1 Pedro 2:4-17","Linaje escogido, real sacerdocio, pueblo adquirido; identidad y conducta; sujeción a autoridades.","real sacerdocio|linaje escogido|piedras vivas|extranjeros y peregrinos|pueblo adquirido","pedro",[]),
+73:("Filipenses 3:17-4:9","Ciudadanos del cielo: Filipos colonia romana; esperar al Salvador; regocijo, paz, pensar en lo bueno.","ciudadan[íi]a|Filipos|colonia romana|regoc[íi]jaos|la paz de Dios","filipenses",[]),
+74:("Mateo 16:13-28","La iglesia y las llaves del Reino: confesión de Pedro, la roca (posturas, incluida la católica según fuentes), atar y desatar, la cruz.","llaves del reino|sobre esta roca|atar y desatar|Ces[áa]rea de Filipo|edificar[ée] mi iglesia","mateo",[]),
+75:("Efesios 6:10-20","El poder del Reino y la guerra espiritual: la armadura; sobriedad, sin excesos.","armadura de Dios|principados|potestades|guerra espiritual|resistir","efesios",[]),
+76:("Mateo 24:14; 28:16-20","Embajadores: toda potestad; discipular naciones; misiones en la historia; mi campo. Cierra la parte 8.","gran comisi[óo]n|todas las naciones|embajadores|misionero|toda potestad","mateo",[]),
+77:("Mateo 25:1-13","Velad (abre parte 9: la consumación): las diez vírgenes; estar preparado sin fijar fechas.","v[íi]rgenes|velad|el esposo|aceite|segunda venida","mateo",[]),
+78:("Mateo 25:31-46","Las ovejas y los cabritos: el Rey juez; obras como fruto; quiénes son 'mis hermanos' (posturas).","ovejas y (los )?cabritos|juicio de las naciones|a uno de estos|castigo eterno|mis hermanos","mateo",[]),
+79:("1 Corintios 15:20-28","Entregará el Reino al Padre: resurrección, enemigos bajo sus pies, la muerte postrera.","entregue el reino|primicias|postrer enemigo|bajo sus pies|resurrecci[óo]n","corintios",[]),
+80:("Apocalipsis 19:11-16","El Rey de reyes: el jinete fiel y verdadero; consuelo para perseguidos; contraste con los imperios.","Rey de reyes|caballo blanco|Fiel y Verdadero|segunda venida|la bestia","apocalipsis",[]),
+81:("Apocalipsis 20:1-15","El reinado y el juicio: premilenialismo, amilenialismo, posmilenialismo, con sus defensores, sin zanjar; el gran trono blanco.","mil a[ñn]os|amilenial|premilenial|posmilenial|trono blanco","apocalipsis",[]),
+82:("Apocalipsis 21:1-22:5","Cielos nuevos y tierra nueva: Dios con nosotros; la ciudad; reinarán por los siglos. Cierra todo el estudio con síntesis y cómo seguir.","cielo nuevo|tierra nueva|nueva Jerusal[ée]n|enjugar[áa]|reinar[áa]n","apocalipsis",[]),
+}
+S.update(S2)

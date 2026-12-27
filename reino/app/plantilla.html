@@ -387,7 +387,7 @@ let rutaActual = '';
 function pintarNav() {
   const actual = rutaActual;
   const it = (h, t) => `<a class="item ${actual === h ? 'actual' : ''}" href="#${h}">${t}</a>`;
-  let h = it('inicio', 'Inicio') + it('como-usar', 'Cómo usar el estudio') + it('marcas', 'Mis marcas y notas');
+  let h = it('inicio', 'Inicio') + it('como-usar', 'Cómo usar el estudio') + it('indice', 'Índice de pasajes') + it('marcas', 'Mis marcas y notas');
   h += '<h4>El plan</h4>';
   D.partes.forEach(pt => {
     const dias = PLAN.filter(p => p.parte === pt.id);
@@ -802,7 +802,7 @@ function render() {
   else if (h === 'palabras') main = vistaPalabras();
   else if (h === 'buscar') main = vistaBuscar();
   else if (h === 'fuentes') main = vistaFuentes();
-  else if (h === 'como-usar') main = vistaTexto(h);
+  else if (h === 'como-usar' || h === 'indice') main = vistaTexto(h);
   else { rutaActual = 'inicio'; main = vistaInicio(); }
   $('#principal').innerHTML = main; ocultarPop();
   $('#herramientas').hidden = !(esDia && D.dias[+m[1]]);

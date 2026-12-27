@@ -1,0 +1,12 @@
+S={
+31:("Lucas 1:26-33; Mateo 2:1-12","Anunciado como Rey: el trono de David; los magos y Herodes, dos reyes frente a frente. Paralelo: Herodes el Grande.","Herodes|magos|trono de David|rey de los jud[íi]os|anunciaci","mateo|lucas",[]),
+32:("Mateo 4:1-11","La tentación: rechazar los reinos del mundo sin cruz; el Rey vence con la Palabra; mis atajos.","tentaci[óo]n|reinos del mundo|desierto|escrito est[áa]|Satan[áa]s","mateo|lucas",[]),
+33:("Juan 6:1-15, 26-69","Quisieron hacerlo rey por la fuerza: un rey para el estómago y la política; Jesús se retira; muchos se vuelven atrás.","hacerle rey|multiplicaci[óo]n|pan de vida|por la fuerza|se volvieron atr[áa]s","juan",[]),
+34:("Lucas 19:11-44","Esperaban que liberara a Israel: zelotes y expectativas mesiánicas; la entrada en un pollino; Jesús llora por Jerusalén.","zelote|liberar a Israel|entrada triunfal|pollino|expectativas? mesi[áa]nica|Hosanna","lucas|mateo",[]),
+35:("Marcos 10:35-45; Juan 13:1-17","Grande es el que sirve: el pedido de Jacobo y Juan; el Hijo del Hombre vino a servir; el lavado de pies; liderazgo de siervo.","lav[óo] los pies|ser servido|siervo de todos|Zebedeo|liderazgo de siervo","marcos|juan",[]),
+36:("Lucas 22:39-53","Sometimiento: Getsemaní, no se haga mi voluntad; guardar la espada; someterse a Dios hoy.","Getseman[íi]|no se haga mi voluntad|sumisi[óo]n|someti|la copa","lucas|mateo",[]),
+37:("Juan 18:28-19:22","Mi reino no es de este mundo: Pilato, Barrabás, la corona de espinas, el letrero; verdad y poder.","Pilato|no es de este mundo|Barrab[áa]s|corona de espinas|INRI","juan",[]),
+38:("Filipenses 2:5-11; Hechos 2:22-36","Humillación y exaltación: cruz, resurrección, sentado a la diestra; Jesús es el Señor (frente a César es señor).","toda rodilla|exaltaci[óo]n|se humill[óo]|a la diestra|Jesucristo es el Señor|kenosis","filipenses|hechos",[]),
+39:("Lucas 24:13-35","Camino a Emaús: esperábamos que él redimiría a Israel; la desilusión; el Cristo explica las Escrituras; corazón ardiendo; al partir el pan.","Ema[úu]s|Cleofas|nosotros esper[áa]bamos|ard[íi]a nuestro coraz|al partir el pan","lucas",[]),
+40:("Hechos 1:1-11","¿Restaurarás el reino a Israel en este tiempo? No les toca saber los tiempos; poder del Espíritu y testigos; la ascensión. Posturas sobre Israel sin zanjar. Cierra la parte 4.","restaurar[áa]s el reino|ascensi[óo]n|me ser[ée]is testigos|tiempos o las sazones|Israel","hechos",[]),
+}

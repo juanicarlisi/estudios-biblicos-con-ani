@@ -147,4 +147,9 @@ def capitulo(nombre, osis, c):
             nt = [x[1] for x in LIBROS][39:]
             for l in open(f):
                 r = l[:6]; _N[(nt[n], int(r[2:4]))].add(int(r[4:6]))
-    return {v: (_T if i == 0 else '') for i, v in enumerate(sorted(_N.get((osis, c), [])))}
+    # capítulos donde la RVR1960 tiene más versículos que la numeración hebrea
+    extra = {('Dan',3):30,('Dan',4):37,('Dan',5):31,('Dan',6):28,('Joel',2):32,('Joel',3):21,('Mal',4):6,('Neh',4):23,('Neh',9):38,
+             ('Exod',8):32,('Exod',22):31,('Deut',12):32,('Deut',13):18,('Deut',22):30,('Deut',29):29,('1Kgs',4):34,('1Chr',6):81,
+             ('2Chr',2):18,('2Chr',14):15,('Eccl',5):20,('Isa',9):21,('Hos',1):11,('Hos',13):16,('Jonah',1):17,('Mic',5):15,('Zech',1):21,('Num',16):50,('2Kgs',11):21,('1Sam',23):29,('Lev',6):30}
+    nums = set(_N.get((osis, c), [])) | set(range(1, extra.get((osis, c), 0) + 1))
+    return {v: (_T if i == 0 else '') for i, v in enumerate(sorted(nums))}

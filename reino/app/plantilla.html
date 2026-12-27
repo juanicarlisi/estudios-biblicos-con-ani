@@ -416,7 +416,7 @@ function vistaInicio() {
         <div class="meta"><span>Parte ${esc(parteDe(p.parte).numero)} · ${esc(parteDe(p.parte).titulo)}</span></div>
         <div class="acciones">${pos && pos.dia && diaPlan(pos.dia) && pos.dia !== d ? `<a class="btn prim" href="#dia-${pos.dia}">Seguir donde quedaste · ${esc(diaPlan(pos.dia).titulo)}</a><a class="btn" href="#dia-${d}">Siguiente: ${esc(p.titulo)}</a>` : `<a class="btn prim" href="#dia-${d}">Abrir este día</a>`}<a class="btn" href="#como-usar">Cómo usarlo</a></div></div></section>
     <h2>Tu avance</h2><div class="mapa-dias">${PLAN.map(x => `<a class="${est.hechos[x.dia] ? 'hecho' : ''} ${pos && pos.dia === x.dia ? 'ahora' : ''}" href="#dia-${x.dia}" title="${esc(x.serie)} · día ${x.n}: ${esc(x.titulo)}"></a>`).join('')}</div>
-    <div class="mapa-ley"><span><i style="background:var(--acero)"></i>Terminado</span><span><i style="background:var(--bronce)"></i>Donde quedaste</span><span><i style="background:var(--line)"></i>Por delante</span><span>${hechos} de ${TOTAL} días terminados · 2 de prueba ya escritos</span></div>
+    <div class="mapa-ley"><span><i style="background:var(--acero)"></i>Terminado</span><span><i style="background:var(--bronce)"></i>Donde quedaste</span><span><i style="background:var(--line)"></i>Por delante</span><span>${hechos} de ${TOTAL} días terminados · ${Object.keys(D.dias).length} ya escritos</span></div>
     <h2>Las partes del estudio</h2><div class="partes">${partes}</div>
     <section class="copia panel"><div><b>Tus marcas, notas y avance</b><p>Se guardan en el navegador de esta compu. Con el botón de guardar (arriba, el disquete) bajás el estudio completo con todas tus marcas adentro; también podés bajar solo una copia de tus marcas para pasarla a otra compu.</p></div>
       <div class="acciones"><button class="btn prim" id="guardar-html-2">Guardar el estudio con mis marcas</button><button class="btn" id="bajar-copia">Copia de mis marcas</button><button class="btn" id="cargar-copia-btn">Cargar copia</button>
@@ -489,7 +489,7 @@ document.addEventListener('click', e => {
 /* ---------- vistas de herramientas ---------- */
 function vistaPlan() {
   const escritos = new Set(Object.keys(D.dias).map(Number));
-  return `<div class="hoja" style="max-width:none"><span class="ojo">Herramientas</span><h1 class="titulo">El plan completo</h1><p class="bajada">Las 9 partes del estudio. Ya se pueden abrir los días de prueba; el resto se escribe después de tu visto bueno.</p>` +
+  return `<div class="hoja" style="max-width:none"><span class="ojo">Herramientas</span><h1 class="titulo">El plan completo</h1><p class="bajada">Las 9 partes del estudio. Ya se pueden abrir los días escritos; el resto se agrega parte por parte.</p>` +
     D.partes.map(pt => `<section class="panel" style="margin:14px 0"><span class="ojo">Parte ${esc(pt.numero)} · ≈${pt.series.reduce((a, x) => a + x.dias, 0)} días</span><h2 style="margin-top:4px">${esc(pt.titulo)}</h2><p class="estado">${esc(pt.bajada || '')}</p>` +
       pt.series.map(sr => { const ds = PLAN.filter(p => p.serie === sr.id); const w = ds.filter(p => escritos.has(p.dia)).length;
         return `<div style="margin:10px 0"><b>${esc(sr.id)} · ${esc(sr.titulo)}</b> <span class="estado">· ≈${sr.dias} días${ds.length ? ` · ${w} de ${ds.length} escritos` : ' · por detallar'}</span><div class="estado" style="margin-top:2px">${esc(sr.enfoque || '')}</div>` +

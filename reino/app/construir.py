@@ -92,6 +92,7 @@ def main():
     js = 'window.DATOS = ' + json.dumps(datos, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';'
     out = plantilla.replace('/*__DATOS__*/', js)
     if not ARTEFACTO: out = documento_local(out)
+    else: out += '<style>#t-descargar { display: none !important }</style>\n'  # el visor no permite descargas
     open(SALIDA, 'w').write(out)
     print(f'{len(PLAN)} días en el plan, {len(dias)} escritos, {len(rvr)} versículos RVR, {len(obras)} obras → {SALIDA}')
 

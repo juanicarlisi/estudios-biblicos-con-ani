@@ -1,0 +1,17 @@
+S={
+41:("Mateo 5:1-3","Pobres en espíritu: la puerta de entrada; bancarrota espiritual, no miseria económica; de ellos es (presente) el Reino. Abre la parte 5: el carácter del Reino.","pobres en esp[íi]ritu|bienaventuranza|pobreza espiritual|humildad","mateo|sermón del monte",[]),
+42:("Mateo 5:4","Los que lloran: duelo por el pecado propio y ajeno; consolación presente y futura; no confundir con tristeza mundana.","los que lloran|consolaci[óo]n|tristeza seg[úu]n Dios|arrepent|contrici[óo]n","mateo|sermón del monte",[]),
+44:("Mateo 11:25-30","Aprended de mí que soy manso y humilde; el yugo y el descanso; el Padre revela a los niños.","manso y humilde|mi yugo|aprended de m[íi]|hallar[ée]is descanso|trabajados y cargados","mateo",[]),
+45:("Mateo 18:1-5; 1 Pedro 5:5-7","Como niños: humildad que no busca ser el mayor; Dios resiste a los soberbios; echar la ansiedad sobre él.","como ni[ñn]os|humildad|soberbios|humillaos|el mayor en el reino","mateo|pedro",[]),
+46:("Mateo 5:6","Hambre y sed de justicia: justicia imputada y vivida; cómo cultivar el apetito; qué lo apaga.","hambre y sed|de justicia|saciados|justificaci[óo]n|santidad","mateo|sermón del monte",[]),
+47:("Mateo 5:7-8","Misericordiosos y limpios de corazón: la misericordia recibida y dada; integridad, ver a Dios.","misericordios|limpio coraz[óo]n|ver[áa]n a Dios|pureza|compasi[óo]n","mateo|sermón del monte",[]),
+48:("Mateo 5:9-12","Pacificadores y perseguidos: hacer la paz sin negar la verdad; el gozo en la persecución; mártires.","pacificador|perseguid|persecuci[óo]n|m[áa]rtires|gozaos y alegraos","mateo|sermón del monte",[]),
+49:("Gálatas 5:13-26","El fruto del Espíritu frente a las obras de la carne; andar en el Espíritu; visión general (cada rasgo se ve en los días 50-52).","fruto del Esp[íi]ritu|obras de la carne|andad en el Esp[íi]ritu|la carne|llenura","g[áa]latas",[]),
+50:("1 Corintios 13; Juan 15:1-17","Amor, gozo y paz: permanecer en la vid; el amor como marca; gozo cumplido; la paz de Cristo.","permaneced|la vid|amor de Dios|gozo|la paz os dejo","juan|corintios",[]),
+51:("Colosenses 3:12-17","Paciencia, benignidad y bondad: vestirse; soportarse y perdonarse; la paz gobierne el corazón.","paciencia|benignidad|bondad|longanimidad|vest[íi]os","colosenses",[]),
+52:("2 Timoteo 2:22-26; Tito 2:11-14","Fe(fidelidad), mansedumbre y dominio propio: corregir con mansedumbre; la gracia que enseña a decir no.","dominio propio|templanza|fidelidad|mansedumbre|la gracia de Dios se ha manifestado","timoteo|tito|pastorales",[]),
+53:("Mateo 18:21-35","Perdonar como el Rey perdona: la deuda impagable; setenta veces siete; perdón y límites/reconciliación según fuentes.","perd[óo]n|setenta veces siete|diez mil talentos|consiervo|amargura","mateo",[]),
+54:("Mateo 5:13-16","Sal y luz: presencia del Reino en el mundo; trabajo y ciudad; no aislarse ni diluirse. Ejemplos históricos si hay.","sal de la tierra|luz del mundo|buenas obras|influencia|Wilberforce","mateo|sermón del monte",[]),
+55:("Mateo 5:17-48","Una justicia mayor: Cristo cumple la ley; el corazón (ira, lujuria, palabra, represalia).","cumplir la ley|mayor que la de los escribas|adulter[óo] en su coraz[óo]n|o[íi]steis que fue dicho|fariseos","mateo|sermón del monte",[]),
+56:("Lucas 6:27-38","Amar a los enemigos: hacer bien, bendecir, orar; misericordiosos como el Padre; cierre de la parte 5.","amad a vuestros enemigos|la otra mejilla|regla de oro|no juzgu[ée]is|venganza","lucas",[]),
+}

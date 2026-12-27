@@ -1,0 +1,14 @@
+S={
+19:("Génesis 11:1-9","Babel: el primer proyecto de reino humano sin Dios; hacerse un nombre; Dios dispersa; Pentecostés como reverso. Mis pequeñas torres.","Babel|hagámonos un nombre|Nimrod|torre|confusión de lenguas","g[ée]nesis|pentateuco",[]),
+20:("Éxodo 5:1-9; 12:29-36; 14:21-31","Faraón: el rey que dice ¿quién es Jehová?; endurecimiento; las plagas contra los dioses de Egipto; liberación y cambio de señor. Paralelo histórico: el faraón como dios.","Faraón|endurec|las plagas|dioses de Egipto|éxodo","[ée]xodo|pentateuco",[]),
+21:("1 Samuel 13:8-14; 15:10-31","Saúl: reinar sin obedecer; obedecer es mejor que sacrificios; la excusa religiosa; temor al pueblo.","Saúl|obedecer es mejor|desechado|Amalec|sacrificios","samuel|hist[oó]ric",[]),
+22:("1 Samuel 16:1-13; 2 Samuel 11:1-12:14","David: conforme al corazón de Dios; su pecado, Natán y el arrepentimiento; el rey bajo el Rey.","corazón de Dios|Betsabé|Natán|David|arrepent","samuel|hist[oó]ric",[]),
+23:("1 Reyes 3:5-15; 10:23-29; 11:1-13","Salomón: sabiduría pedida, gloria, corazón dividido por riqueza, poder y mujeres (Dt 17); uno mayor que Salomón.","Salomón|corazón dividido|sabiduría|más que Salomón|idolatr","reyes|hist[oó]ric",[]),
+24:("1 Reyes 12:1-20; 2 Reyes 18:1-8; 22:1-23:3","El reino partido por la dureza de Roboam; los reyes buenos (Ezequías, Josías): reforma y Palabra hallada.","Roboam|Jeroboam|Ezequías|Josías|libro de la ley|reino dividido","reyes|cr[oó]nicas|hist[oó]ric",[]),
+25:("Isaías 10:5-19; 37:14-38","Asiria: el imperio como vara de Dios que se cree autor; Senaquerib y la oración de Ezequías. Historia: crueldad y prisma de Senaquerib si las fuentes lo dan.","Asiria|Senaquerib|Ezequías|Rabsaces|Nínive","isa[íi]as",[]),
+26:("Daniel 4","Nabucodonosor humillado: el Altísimo gobierna el reino de los hombres; orgullo y humildad.","Nabucodonosor|Babilonia|el Altísimo|soberbia|humill","daniel",[]),
+27:("Daniel 2","La estatua de cuatro metales y la piedra no cortada con mano; un reino que no será destruido.","estatua|sueño de Nabucodonosor|la piedra|cuatro imperios|jamás destruido","daniel",[]),
+28:("Esdras 1:1-4; Ester 4:10-17","Persia: Dios despierta el espíritu de Ciro; la providencia oculta en Ester; servir bajo un rey pagano. Paralelo: cilindro de Ciro.","Ciro|Ester|Mardoqueo|providencia|persa","esdras|ester|hist[oó]ric",[]),
+29:("Daniel 8:15-22; Lucas 2:1-14; Gálatas 4:4","Grecia y Roma: Alejandro, los Antíoco, Augusto y el censo; el cumplimiento del tiempo; el evangelio del César frente al del Señor.","Alejandro Magno|Augusto|imperio romano|Antíoco|censo|cumplimiento del tiempo","lucas|daniel|g[áa]latas",[]),
+30:("Salmo 46; Hebreos 12:25-29","Los imperios pasan (Roma, otros) y el Reino inconmovible permanece; cómo vivir las crisis; gratitud y reverencia. Cierre de la parte 3.","inconmovible|imperio romano|caída de Roma|Agustín|Napole[oó]n|Castillo fuerte","hebreos|salmos",[]),
+}
